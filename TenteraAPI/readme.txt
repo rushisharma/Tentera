@@ -1,0 +1,4 @@
+- Project is using PostgreSql and db script is given in document folder.
+- for run project go to tentera folder open cmd and run "dotnet run" command.
+- Added swagger for listout endpoints, after run project swagger can open in below url.
+- http://localhost:5123/swagger/index.html

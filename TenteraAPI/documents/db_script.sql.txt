@@ -1,0 +1,23 @@
+CREATE TABLE account (
+    id bigSERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    ic_num bigint UNIQUE not null,
+	mob_num bigint not null,
+    email VARCHAR(100) not null,
+	pin integer, is_biometric boolean DEFAULT false
+);
+
+CREATE TABLE mobile_validate (
+    id bigSERIAL PRIMARY KEY,
+    mob_num bigint not null,
+    otp int UNIQUE,
+	valid_till bigint not null    
+);
+
+CREATE TABLE email_validate (
+    id bigSERIAL PRIMARY KEY,
+    email VARCHAR(100) not null,
+    otp int UNIQUE,
+	valid_till bigint not null    
+);
+
